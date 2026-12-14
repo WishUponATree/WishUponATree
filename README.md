@@ -1,5 +1,4 @@
-Hi! I'm Linda, she/her. I'm an undergraduate at Northwestern University studying Computer Science, Data Science, and Creative Writing.
-
+Hi! I'm Linda. I'm a second-year undergraduate student at Northwestern University studying Computer Science.
 <!--
 **WishUponATree/WishUponATree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
